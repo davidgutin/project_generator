@@ -44,6 +44,8 @@ pyinstaller --onefile --noconsole --name=GeneradorProyectos \
   --add-data "templates/base.blend;templates" main.py
 ```
 
+Watch the demo here: https://youtu.be/uAyGbgvPB1A
+
 ## Download
 
 Get the latest `.exe` from the [Releases](../../releases) page.
